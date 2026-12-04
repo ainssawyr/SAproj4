@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Album Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><p class="eyebrow">THE RECORD SHELF / 01</p><h1>Album Finder<span>.</span></h1><p>Find your next favorite record.</p></header>
+  <main>
+    <nav id="genres" aria-label="Genres"></nav>
+    <section class="controls" aria-label="Album filters">
+      <label for="subgenre">Subgenre</label>
+      <select id="subgenre"><option>All</option></select>
+      <label for="decade">Decade</label>
+      <select id="decade"><option value="All">All decades</option><option value="1950">1950s</option><option value="1960">1960s</option><option value="1970">1970s</option><option value="1980">1980s</option><option value="1990">1990s</option><option value="2000">2000s</option><option value="2010">2010s</option><option value="2020">2020s</option></select>
+      <form id="search-form"><label for="search">Find a record</label><div class="search-row"><input id="search" placeholder="Album or artist..." type="search"><button>Search</button></div></form>
+      <button id="random" class="accent">Shuffle album ↗</button>
+    </section>
+    <p id="status" role="status"></p>
+    <article id="record">
+      <div class="record-layout">
+        <div class="rank"><small>COLLECTION POSITION</small><strong id="rank"></strong></div>
+        <div class="cover" id="cover"><div class="placeholder">33⅓<br>RPM</div><img id="art" alt="" hidden></div>
+        <div class="votes"><button id="like" aria-label="Like album" aria-pressed="false">↑</button><button id="dislike" aria-label="Dislike album" aria-pressed="false">↓</button></div>
+      </div>
+      <p id="tags" class="eyebrow"></p><h2 id="title"></h2><p id="artist"></p><p id="year"></p>
+      <a id="spotify" target="_blank" rel="noopener noreferrer">Listen on Spotify ↗</a>
+      <section class="about"><h3>About the record</h3><p id="bio"></p></section>
+    </article>
+    <footer><span>ALBUM FINDER / CLASS PROJECT</span><span id="liked"></span></footer>
+  </main>
+</body>
+</html>
